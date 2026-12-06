@@ -1,0 +1,19 @@
+KASHAF FATIMA / STUDIO PRO
+
+1. Create a public repository named exactly KASHAFFATIMA956 in your GitHub account.
+2. Extract this ZIP. Upload the CONTENTS of the extracted folder (README.md, assets/, scripts/, and .github/). Do not upload the outer folder itself.
+3. The .github folder may be hidden on your computer. Include it, or create .github/workflows/update-profile.yml via GitHub's Add file > Create new file.
+4. In the repository, open Settings > Actions > General. Enable Actions and permit read/write workflow permissions if your account policy allows it.
+5. Open Actions > Refresh profile > Run workflow. The first run populates project cards, language shares, contribution calendar and animated trail. The workflow uses the built-in GitHub token, not a password or pasted API key.
+6. New public non-fork repositories appear automatically on the next successful daily refresh. The four selected projects remain curated manually.
+7. Open your GitHub profile to check the real layout. GitHub controls the surrounding page and supports a limited set of HTML, so it cannot reproduce an arbitrary website layout.
+
+Notes:
+- The portrait is a fictional procedural particle illustration, not a photograph or a likeness. No personal photo was supplied.
+- Main SVG panels are self-hosted, readable in both GitHub themes. GitHub controls animation playback and image caching.
+- Language statistics measure source bytes, not proficiency. Contribution metrics use GitHub's public contribution calendar and cover its rolling-year period.
+- Trophy and skill icon images and contact badges still use external services; if unavailable, the native GitHub links remain usable.
+- A successful first refresh is required to display actual data. No fabricated activity numbers are included.
+- The contribution animation is a custom moving trail, not an official GitHub feature.
+
+The animated trail is not an eating-squares snake. The fictional hero uses only two animations. If the contribution API rejects the workflow token, use an optional personal token stored as a repository Actions secret, never in source code. Project illustrations are icons, not screenshots.
