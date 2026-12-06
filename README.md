@@ -16,8 +16,11 @@
 
 
 <!-- AUTO_PROJECTS_START -->
-- [Java Programming](https://github.com/KASHAFFATIMA956/JAVA)
-- [Browse all repositories](https://github.com/KASHAFFATIMA956?tab=repositories)
+<table>
+<tr><td width="50%" valign="top"><h4><a href="https://github.com/KASHAFFATIMA956/JAVA">JAVA</a></h4><p>Public project</p><sub>Repository</sub></td><td></td></tr>
+</table>
+
+[Browse all repositories](https://github.com/KASHAFFATIMA956?tab=repositories)
 <!-- AUTO_PROJECTS_END -->
 
 </details>
