@@ -17,7 +17,7 @@
 
 <!-- AUTO_PROJECTS_START -->
 <table>
-<tr><td width="50%" valign="top"><h4><a href="https://github.com/KASHAFFATIMA956/JAVA">JAVA</a></h4><p>Public project</p><sub>Repository</sub></td><td></td></tr>
+<tr><td width="50%" valign="top"><h4><a href="https://github.com/KASHAFFATIMA956/BLACKTRACE">BLACKTRACE</a></h4><p>A machine learning-based phishing URL detection system using SVM and KNN to classify URLs as legitimate or phishing through URL feature analysis.</p><sub>Python</sub></td><td width="50%" valign="top"><h4><a href="https://github.com/KASHAFFATIMA956/JAVA">JAVA</a></h4><p>Public project</p><sub>Repository</sub></td></tr>
 </table>
 
 [Browse all repositories](https://github.com/KASHAFFATIMA956?tab=repositories)
